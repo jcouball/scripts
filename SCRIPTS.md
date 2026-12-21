@@ -18,9 +18,8 @@ minimalist `$ `.
 
 ## brew-bundle-dump
 
-Updates the global Homebrew `Brewfile` by running `brew bundle dump`
-with flags to include all installed packages (including Mac App Store
-apps), add descriptions, and overwrite the existing file.
+Updates the global Homebrew `Brewfile`, `~/.Brewfile`, by running
+`brew bundle dump --global --force`, which overwrites the existing file.
 
 ## create-profile-d
 
