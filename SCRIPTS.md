@@ -14,7 +14,7 @@ of a Git repository.
 ## bare-prompt
 
 A simple shell script that sets the command line prompt (`PS1`) to a
-minimalist `$ `.
+minimalist `$` followed by a space.
 
 ## brew-bundle-dump
 
