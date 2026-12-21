@@ -1,0 +1,30 @@
+---
+name: Markdown
+
+permissions:
+  contents: read
+
+on:
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  markdownlint:
+    name: Lint Markdown
+
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      # CHANGELOG.md is written by release-please, in a layout these rules
+      # reject, so it is left out.
+      - name: Lint Markdown
+        run: >-
+          npx --yes markdownlint-cli@0.50.1
+          --config .markdownlint.yml
+          --ignore CHANGELOG.md
+          '**/*.md'
