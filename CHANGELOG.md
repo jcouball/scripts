@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/jcouball/scripts/compare/v1.0.0...v1.0.1) (2026-12-21)
+
+
+### Other Changes
+
+* Lint the Markdown files on pull requests ([bd9ba77](https://github.com/jcouball/scripts/commit/bd9ba775b8b75b9cbeac1a3ad242698566634a14))
+
 ## [1.0.0](https://github.com/jcouball/scripts/compare/v0.3.13...v1.0.0) (2026-12-21)
 
 
