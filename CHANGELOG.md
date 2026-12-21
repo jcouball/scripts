@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.0.0](https://github.com/jcouball/scripts/compare/v0.3.13...v1.0.0) (2026-12-21)
+
+
+### ⚠ BREAKING CHANGES
+
+* asdf-update-tools, ruby-wrapper and ruby-wrapper-list are no longer installed. Use the mise commands above.
+
+### Features
+
+* Remove asdf-update-tools, ruby-wrapper and ruby-wrapper-list ([d4b3b5a](https://github.com/jcouball/scripts/commit/d4b3b5a057c895e7aa147176f3116f5272d67a6e))
+
+
+### Bug Fixes
+
+* **brew-bundle-dump:** Remove the asdf workaround and the Homebrew version check ([4da9315](https://github.com/jcouball/scripts/commit/4da93159494560a33cab78625f3f8918437c9674))
+
 ## [0.3.13](https://github.com/jcouball/scripts/compare/v0.3.12...v0.3.13) (2026-07-29)
 
 
