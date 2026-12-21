@@ -133,19 +133,6 @@ A wrapper script that executes the `rubocop` command using the version
 specified in the current project\'s `Gemfile`, ensuring consistent style
 checks.
 
-## ruby-wrapper
-
-A sophisticated wrapper for running a Ruby script from a specific gem in
-an isolated environment. It uses `asdf` to manage the Ruby version and
-`bundler` to manage the gem and its dependencies within a dedicated
-directory (`~/.local/share/<gem-name>`), which it automatically cleans
-monthly.
-
-## ruby-wrapper-list
-
-Lists all the isolated Ruby gem environments that have been created by
-the `ruby-wrapper` script in the `~/.local/share` directory.
-
 ## run-until-fail
 
 Executes a given command repeatedly in a loop until it fails (i.e.,
